@@ -46,12 +46,36 @@ Como los datos están en tu móvil, puedes borrarlos desde la propia app o desin
 Armarius no está dirigida a menores de 13 años ni recopila datos de ellos.
 
 ---
-
 ## Praecentor
 
-[Completar con los datos reales de Praecentor: micrófono y grabaciones, almacenamiento local, permisos, compras y terceros. Mismo formato que arriba.]
+Praecentor es un afinador y una herramienta de práctica musical que funciona **en tu móvil**. No hay cuenta, no hay servidor propio, no hay anuncios y la app no solicita el permiso de Internet.
 
----
+### Datos que se guardan
+- Tus grabaciones de audio, su análisis (notas, afinación, partitura aproximada), tu historial y estadísticas de práctica, tus objetivos y tus ajustes. Todo queda **solo en tu dispositivo**.
+- El audio del micrófono se procesa en el propio móvil. No se envía a ningún sitio.
+- No recopilamos, vendemos ni compartimos datos personales. No usamos analíticas, publicidad ni rastreadores propios.
+
+### Conexiones a terceros
+Praecentor no se conecta a ningún servidor propio ni de terceros, salvo:
+- **Google Play**, para gestionar la compra Pro y restaurarla (ver «Compras»).
+- **Copia de seguridad de Android (Google)**: si la tienes activada en tu teléfono, Android puede copiar en tu cuenta de Google el historial y los ajustes de la app, según su propia política. Los audios no se incluyen en esa copia.
+
+### Permisos
+- **Micrófono**: afinar, grabar, entrenar el oído. Solo se usa mientras la app está en uso.
+- **Archivos / almacenamiento**: guardar una copia de tu historial, audios y ajustes en la carpeta pública «Afinador» y restaurarla al reinstalar. Es opcional: la app te explica el motivo antes de pedirlo y puedes desactivarla en Ajustes.
+- **Notificaciones y arranque del móvil**: recordatorio diario de práctica. Es opcional.
+
+### Copias de seguridad y exportación
+La copia en la carpeta «Afinador» se queda en tu móvil, y desde ahí puedes llevarla donde quieras. Las exportaciones (Word, Excel, PDF, audio) las generas y compartes tú; Praecentor no las envía a ningún sitio.
+
+### Compras
+La versión Pro es una compra única gestionada por **Google Play**. No recibimos tus datos de pago. La app solo sabe si la compra está activa.
+
+### Tus derechos
+Como los datos están en tu móvil, puedes borrarlos desde la propia app (borrar grabaciones) o desinstalándola. La carpeta «Afinador» y la copia de Google, si existen, las puedes borrar tú mismo. No tenemos copia que borrar.
+
+### Menores
+Praecentor no está dirigida a menores de 13 años ni recopila datos de ellos.
 
 ## Cambios en esta política
 Si cambia, se publicará aquí con una nueva fecha.
