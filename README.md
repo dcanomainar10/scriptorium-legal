@@ -5,7 +5,7 @@ Aplicaciones del estudio Scriptorium:
 - **Armarius** (organizador de colecciones): [Política de privacidad](#armarius)
 - **Praecentor**: [Política de privacidad](#praecentor)
 
-Última actualización: [fecha]
+Última actualización: 18/12/2025
 
 ---
 
@@ -81,4 +81,4 @@ Praecentor no está dirigida a menores de 13 años ni recopila datos de ellos.
 Si cambia, se publicará aquí con una nueva fecha.
 
 ## Contacto
-[correo público de contacto]
+d.mainar.dev@gmail.com
